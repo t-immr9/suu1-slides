@@ -4,7 +4,7 @@
    ・ページを開いたら、科目の全スライドを裏で1つずつ取って保存する（まだ開いていない回もオフラインで開けるように）。
      中身が変わったものだけ取り直す（ハッシュで判断）。 */
 const NS = "suu1-slides";
-const VERSION = "48773201e464";
+const VERSION = "95eb8fd16941";
 const FILES = {
  "index.html": "61379d13ceac",
  "quadratic/3-17_furikaeri-niji.html": "eaad0eb72b68",
@@ -70,7 +70,7 @@ const FILES = {
  "data-analysis/5-2_daihyouchi.html": "ddba07fcafe1",
  "data-analysis/5-3_data-chirabari.html": "873270153269",
  "data-analysis/5-4_data-soukan.html": "5d77a8636e1d",
- "data-analysis/5-5_soukan-keisuu.html": "4aa06577259b",
+ "data-analysis/5-5_soukan-keisuu.html": "cfbbac8919c3",
  "data-analysis/5-6_kasetsu-kentei.html": "0e816372ad2c",
  "data-analysis/5-7_furikaeri-chirabari.html": "d162b3efb4c2",
  "data-analysis/5-8_mondai-a.html": "fb7245945683",
