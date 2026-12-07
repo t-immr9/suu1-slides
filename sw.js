@@ -4,7 +4,7 @@
    ・ページを開いたら、科目の全スライドを裏で1つずつ取って保存する（まだ開いていない回もオフラインで開けるように）。
      中身が変わったものだけ取り直す（ハッシュで判断）。 */
 const NS = "suu1-slides";
-const VERSION = "edb632a717d3";
+const VERSION = "592a3fd54335";
 const FILES = {
  "index.html": "f4ba4dad4201",
  "quadratic/3-17_furikaeri-niji.html": "eaad0eb72b68",
@@ -36,7 +36,7 @@ const FILES = {
  "trig-ratio/4-2_sankakuhi-riyou.html": "00713faf2a6a",
  "trig-ratio/4-3_sougo-kankei.html": "26743e787d49",
  "trig-ratio/4-4_sankakuhi-kakuchou.html": "fdff2d5d3361",
- "trig-ratio/4-5_kaku-motomeru.html": "cf8fba7880ed",
+ "trig-ratio/4-5_kaku-motomeru.html": "231e3425636e",
  "trig-ratio/4-6_furikaeri-sankakuhi.html": "4d1600bbd828",
  "trig-ratio/4-7_setsumatsu-sankakuhi.html": "c29535cd086b",
  "trig-ratio/4-8_seigen-teiri.html": "e7bd00e3007c",
