@@ -4,7 +4,7 @@
    ・ページを開いたら、科目の全スライドを裏で1つずつ取って保存する（まだ開いていない回もオフラインで開けるように）。
      中身が変わったものだけ取り直す（ハッシュで判断）。 */
 const NS = "suu1-slides";
-const VERSION = "592a3fd54335";
+const VERSION = "023feb5a7e3b";
 const FILES = {
  "index.html": "f4ba4dad4201",
  "quadratic/3-17_furikaeri-niji.html": "eaad0eb72b68",
@@ -32,15 +32,15 @@ const FILES = {
  "quadratic/katex/fonts/KaTeX_Size3-Regular.woff2": "19a7caadfb66",
  "quadratic/katex/fonts/KaTeX_Size4-Regular.woff2": "9bed17fb92f2",
  "quadratic/katex/fonts/KaTeX_Typewriter-Regular.woff2": "7a08883fffc6",
- "trig-ratio/4-1_eikaku-sankakuhi.html": "456052b63c61",
- "trig-ratio/4-2_sankakuhi-riyou.html": "00713faf2a6a",
- "trig-ratio/4-3_sougo-kankei.html": "26743e787d49",
- "trig-ratio/4-4_sankakuhi-kakuchou.html": "fdff2d5d3361",
- "trig-ratio/4-5_kaku-motomeru.html": "231e3425636e",
+ "trig-ratio/4-1_eikaku-sankakuhi.html": "b1958e3a0892",
+ "trig-ratio/4-2_sankakuhi-riyou.html": "e057e697e8b2",
+ "trig-ratio/4-3_sougo-kankei.html": "2fa2b7a50089",
+ "trig-ratio/4-4_sankakuhi-kakuchou.html": "92fd4a8e0d9f",
+ "trig-ratio/4-5_kaku-motomeru.html": "b9059d815a61",
  "trig-ratio/4-6_furikaeri-sankakuhi.html": "4d1600bbd828",
  "trig-ratio/4-7_setsumatsu-sankakuhi.html": "c29535cd086b",
- "trig-ratio/4-8_seigen-teiri.html": "e7bd00e3007c",
- "trig-ratio/4-9_yogen-teiri.html": "3d8b6149cbe6",
+ "trig-ratio/4-8_seigen-teiri.html": "674830500710",
+ "trig-ratio/4-9_yogen-teiri.html": "33eb21254748",
  "trig-ratio/4-10_menseki.html": "e708a9b7a5c0",
  "trig-ratio/4-11_zukei-keiryou.html": "b185097dd34a",
  "trig-ratio/4-12_furikaeri-seigen-yogen.html": "a6c8838d19a4",
