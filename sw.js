@@ -4,7 +4,7 @@
    ・ページを開いたら、科目の全スライドを裏で1つずつ取って保存する（まだ開いていない回もオフラインで開けるように）。
      中身が変わったものだけ取り直す（ハッシュで判断）。 */
 const NS = "suu1-slides";
-const VERSION = "023feb5a7e3b";
+const VERSION = "98519f0aeabd";
 const FILES = {
  "index.html": "f4ba4dad4201",
  "quadratic/3-17_furikaeri-niji.html": "eaad0eb72b68",
@@ -32,20 +32,20 @@ const FILES = {
  "quadratic/katex/fonts/KaTeX_Size3-Regular.woff2": "19a7caadfb66",
  "quadratic/katex/fonts/KaTeX_Size4-Regular.woff2": "9bed17fb92f2",
  "quadratic/katex/fonts/KaTeX_Typewriter-Regular.woff2": "7a08883fffc6",
- "trig-ratio/4-1_eikaku-sankakuhi.html": "b1958e3a0892",
- "trig-ratio/4-2_sankakuhi-riyou.html": "e057e697e8b2",
- "trig-ratio/4-3_sougo-kankei.html": "2fa2b7a50089",
- "trig-ratio/4-4_sankakuhi-kakuchou.html": "92fd4a8e0d9f",
- "trig-ratio/4-5_kaku-motomeru.html": "b9059d815a61",
- "trig-ratio/4-6_furikaeri-sankakuhi.html": "4d1600bbd828",
- "trig-ratio/4-7_setsumatsu-sankakuhi.html": "c29535cd086b",
- "trig-ratio/4-8_seigen-teiri.html": "674830500710",
- "trig-ratio/4-9_yogen-teiri.html": "33eb21254748",
- "trig-ratio/4-10_menseki.html": "e708a9b7a5c0",
- "trig-ratio/4-11_zukei-keiryou.html": "b185097dd34a",
- "trig-ratio/4-12_furikaeri-seigen-yogen.html": "a6c8838d19a4",
- "trig-ratio/4-13_setsumatsu-seigen-yogen.html": "5bf0ad703f5a",
- "trig-ratio/4-15_shoumatsu-mondai.html": "a554e64d1e21",
+ "trig-ratio/4-1_eikaku-sankakuhi.html": "2cac4a9dd5c6",
+ "trig-ratio/4-2_sankakuhi-riyou.html": "eb1428887027",
+ "trig-ratio/4-3_sougo-kankei.html": "91011735756a",
+ "trig-ratio/4-4_sankakuhi-kakuchou.html": "8f1f6415c603",
+ "trig-ratio/4-5_kaku-motomeru.html": "bd8410e1d08f",
+ "trig-ratio/4-6_furikaeri-sankakuhi.html": "220675b78815",
+ "trig-ratio/4-7_setsumatsu-sankakuhi.html": "5949272c123f",
+ "trig-ratio/4-8_seigen-teiri.html": "0db6606327b0",
+ "trig-ratio/4-9_yogen-teiri.html": "6883a7506fdb",
+ "trig-ratio/4-10_menseki.html": "54822a8c3e20",
+ "trig-ratio/4-11_zukei-keiryou.html": "a80f7ac395f4",
+ "trig-ratio/4-12_furikaeri-seigen-yogen.html": "72bd3ed6d3e9",
+ "trig-ratio/4-13_setsumatsu-seigen-yogen.html": "3b838c92fc77",
+ "trig-ratio/4-15_shoumatsu-mondai.html": "9a9f5b9b603a",
  "trig-ratio/katex/katex.min.css": "3f94e1b737ae",
  "trig-ratio/katex/katex.min.js": "4881bfc93aaf",
  "trig-ratio/katex/fonts/KaTeX_AMS-Regular.woff2": "34494743736f",
